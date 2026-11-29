@@ -26,9 +26,9 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'C',
     name: '架构原理：它为什么能工作',
-    desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里',
+    desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里 / 稀疏窗口的跨度',
     color: '#8b5cf6',
-    nums: [7, 8, 26, 77, 82, 89],
+    nums: [7, 8, 26, 77, 82, 89, 97],
   },
   {
     key: 'D',
@@ -78,3 +78,4 @@ export const CONCEPT_ROUTES = [
   { key: 'engineering', name: '工程派', groups: ['A', 'C', 'D', 'F', 'H'], who: '做推理部署、要压成本' },
   { key: 'research', name: '研究派', groups: ['A', 'C', 'D', 'G', 'E'], who: '读论文、做机制实验' },
 ];
+
