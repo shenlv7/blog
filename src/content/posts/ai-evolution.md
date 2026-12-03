@@ -60,7 +60,7 @@ slug: "ai-evolution"
 | 10 | 1997 | [赢下棋王靠每秒两亿个局面，记住一千步靠把梯度原样传回去](/blog/posts/ai-evolution-10-1997-deepblue-lstm/) | Deep Blue（1997-05 纽约，3.5–2.5，30 个 RS/6000 节点 / 480 芯片，持续约 2 亿局面/秒）/ LSTM（Neural Computation 9(8):1735–1780，44 页，可桥接 1000+ 步） | ✅ 已发 |
 | 11 | 2006 | [随机权重训出来的深度自编码器，最优解是一张平均图](/blog/posts/ai-evolution-11-2006-dbn-pretraining/) | 深度信念网络（Neural Computation 18(7):1527–1554，互补先验 + 贪心逐层）/ 30 维码重构平方误差 3.00 对 PCA 13.87（Science 313:504–507）/ Bengio 等 NIPS 2006 把方法推广到普通前馈网络 | ✅ 已发 |
 | 12 | 2012 | [把 26.2% 压到 15.3% 的不是一张网，是一套工程](/blog/posts/ai-evolution-12-2012-alexnet/) | AlexNet（NIPS 2012，6000 万参数 / 650,000 神经元 / 2×GTX 580 3GB，90 轮 5–6 天；ILSVRC-2012 top-5 15.3% 为 7 网集成，单网 18.2%，第二名 26.2%） | ✅ 已发 |
-| 13 | 2014 | 一个造假，一个识假 | GAN / seq2seq | ⬜ 待写 |
+| 13 | 2014 | [不算似然也能生成，不对齐也能翻译](/blog/posts/ai-evolution-13-2014-gan-seq2seq/) | GAN（arXiv:1406.2661，NIPS 2014，MNIST Parzen 225±2 / TFD 2057±26）/ seq2seq（arXiv:1409.3215，编码解码各 4 层 LSTM、8000 维状态，WMT'14 EN→FR 34.81 vs SMT 33.30）/ GNMT 上线（2016，官方称错误率 −60%） | ✅ 已发 |
 | 14 | 2017 | 把"顺序"扔掉，反而更快 | Transformer | ⬜ 待写 |
 
 ### 第四幕 · 现在（2020–2026）
@@ -99,6 +99,7 @@ slug: "ai-evolution"
 ---
 
 *本栏目与 `ai-concepts` 概念卡片互为纵横：这一栏讲"怎么走到今天的"，那一栏讲"今天的东西是怎么造的"。*
+
 
 
 
