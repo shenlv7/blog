@@ -54,9 +54,9 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'G',
     name: '可解释与前沿机制',
-    desc: '注意力汇、提示压缩、推理时计算、SSM、长上下文外推、SAE',
+    desc: '注意力汇、提示压缩、推理时计算、SSM、长上下文外推、SAE、解释忠实性',
     color: '#ec4899',
-    nums: [43, 44, 45, 46, 50, 51, 54, 64, 100],
+    nums: [43, 44, 45, 46, 50, 51, 54, 64, 100, 102],
   },
   {
     key: 'H',
