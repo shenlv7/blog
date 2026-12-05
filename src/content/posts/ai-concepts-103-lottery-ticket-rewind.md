@@ -89,7 +89,7 @@ p_rd = train(init_new, mask, 900)      # 换随机初值
 p_nr = train(w_prev,   mask, 900)      # 保留训练值继续
 ```
 
-完整脚本（含数据生成、种子方差、下面两个混淆检验）在仓库 `demos/ai-concepts-103-lottery-ticket-rewind.py`，单机约 4 分钟跑完。
+完整脚本（含数据生成、种子方差、下面两个混淆检验）在仓库：[demos/ai-concepts-103-lottery-ticket-rewind.py](https://github.com/shenlv7/blog/blob/main/demos/ai-concepts-103-lottery-ticket-rewind.py)，单机约 4 分钟跑完。
 
 ## 💡 两个混淆，一个比一个致命
 
