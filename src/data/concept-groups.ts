@@ -61,9 +61,9 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'H',
     name: '评估与安全',
-    desc: '幻觉、提示注入、数据投毒、评测方法、水印、置信度标定',
+    desc: '幻觉、提示注入、数据投毒、评测方法、水印、置信度标定与共形预测',
     color: '#ef4444',
-    nums: [18, 19, 33, 52, 57, 66, 84, 93, 101],
+    nums: [18, 19, 33, 52, 57, 66, 84, 93, 101, 104],
   },
 ];
 
@@ -78,6 +78,7 @@ export const CONCEPT_ROUTES = [
   { key: 'engineering', name: '工程派', groups: ['A', 'C', 'D', 'F', 'H'], who: '做推理部署、要压成本' },
   { key: 'research', name: '研究派', groups: ['A', 'C', 'D', 'G', 'E'], who: '读论文、做机制实验' },
 ];
+
 
 
 
