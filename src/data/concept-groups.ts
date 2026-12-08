@@ -54,9 +54,9 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'G',
     name: '可解释与前沿机制',
-    desc: '注意力汇、提示压缩、推理时计算、SSM、长上下文外推、SAE、解释忠实性',
+    desc: '注意力汇、提示压缩、推理时计算、SSM、长上下文外推、SAE、CFG 的分布偏移、解释忠实性',
     color: '#ec4899',
-    nums: [43, 44, 45, 46, 50, 51, 54, 64, 100, 102],
+    nums: [43, 44, 45, 46, 50, 51, 54, 64, 100, 102, 106],
   },
   {
     key: 'H',
@@ -78,6 +78,7 @@ export const CONCEPT_ROUTES = [
   { key: 'engineering', name: '工程派', groups: ['A', 'C', 'D', 'F', 'H'], who: '做推理部署、要压成本' },
   { key: 'research', name: '研究派', groups: ['A', 'C', 'D', 'G', 'E'], who: '读论文、做机制实验' },
 ];
+
 
 
 
