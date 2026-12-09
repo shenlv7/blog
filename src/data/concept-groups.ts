@@ -35,7 +35,7 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
     name: '推理效率：省显存、省时间',
     desc: '量化、调度、剪枝、专家并行 —— 全系列最硬的一组',
     color: '#f59e0b',
-    nums: [20, 21, 22, 23, 29, 30, 31, 32, 34, 40, 41, 42, 47, 56, 58, 59, 69, 72, 85, 91, 96, 99, 103],
+    nums: [20, 21, 22, 23, 29, 30, 31, 32, 34, 40, 41, 42, 47, 56, 58, 59, 69, 72, 85, 91, 96, 99, 103, 107],
   },
   {
     key: 'E',
@@ -78,6 +78,7 @@ export const CONCEPT_ROUTES = [
   { key: 'engineering', name: '工程派', groups: ['A', 'C', 'D', 'F', 'H'], who: '做推理部署、要压成本' },
   { key: 'research', name: '研究派', groups: ['A', 'C', 'D', 'G', 'E'], who: '读论文、做机制实验' },
 ];
+
 
 
 
