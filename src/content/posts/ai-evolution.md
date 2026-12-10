@@ -67,7 +67,7 @@ slug: "ai-evolution"
 
 | # | 年份 | 那一篇 | 产物 | 状态 |
 |---|---|---|---|---|
-| 15 | 2020 | 参数翻十倍，loss 降多少是可以算的 | GPT-3 / scaling laws | ⬜ 待写 |
+| 15 | 2020 | [参数翻十倍 loss 只降 5%，但这次降多少是提前算出来的](/blog/posts/ai-evolution-15-2020-scaling-laws/) | 缩放律 arXiv:2001.08361（α_N≈0.076 / α_D≈0.095 / α_C≈0.050，C≈6ND）/ GPT-3 175B、300B token、约 3.15×10²³ FLOPs（八档 125M–175B）/ in-context learning / GPT-3 API | ✅ 已发 |
 | 16 | 2022–2026 | 对齐不是终点，是产品化的开始 | ChatGPT / 多模态 / 智能体 | ⬜ 待写 |
 
 ## 那十六个坎
@@ -99,6 +99,7 @@ slug: "ai-evolution"
 ---
 
 *本栏目与 `ai-concepts` 概念卡片互为纵横：这一栏讲"怎么走到今天的"，那一栏讲"今天的东西是怎么造的"。*
+
 
 
 
