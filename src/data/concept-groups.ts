@@ -42,7 +42,7 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
     name: '训练与对齐：怎么改模型',
     desc: '数据去重、微调、蒸馏、偏好对齐、分布式、优化器与调度',
     color: '#10b981',
-    nums: [24, 25, 27, 28, 35, 48, 49, 53, 63, 67, 70, 71, 73, 75, 76, 78, 79, 80, 81, 83, 87, 88, 94],
+    nums: [24, 25, 27, 28, 35, 48, 49, 53, 63, 67, 70, 71, 73, 75, 76, 78, 79, 80, 81, 83, 87, 88, 94, 108],
   },
   {
     key: 'F',
@@ -78,6 +78,7 @@ export const CONCEPT_ROUTES = [
   { key: 'engineering', name: '工程派', groups: ['A', 'C', 'D', 'F', 'H'], who: '做推理部署、要压成本' },
   { key: 'research', name: '研究派', groups: ['A', 'C', 'D', 'G', 'E'], who: '读论文、做机制实验' },
 ];
+
 
 
 
