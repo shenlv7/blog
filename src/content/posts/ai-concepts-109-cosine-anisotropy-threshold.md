@@ -25,7 +25,7 @@ slug: "ai-concepts-109-cosine-anisotropy-threshold"
 
 ## 🔬 机制：余弦退化成距离的线性读数
 
-设语料里每条向量 $x_i = m + u_i$，其中 $m$ 是所有向量共享的公共方向，$u_i$ 是各自的偏移。两条向量的余弦是
+设语料里每条向量 `x_i = m + u_i`，其中 `m` 是所有向量共享的公共方向，`u_i` 是各自的偏移。两条向量的余弦是
 
 ```text
 cos(x_i, x_j) = (‖m‖² + m·(u_i+u_j) + u_i·u_j) / (‖m+u_i‖·‖m+u_j‖)
