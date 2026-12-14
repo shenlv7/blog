@@ -68,7 +68,7 @@ slug: "ai-evolution"
 | # | 年份 | 那一篇 | 产物 | 状态 |
 |---|---|---|---|---|
 | 15 | 2020 | [参数翻十倍 loss 只降 5%，但这次降多少是提前算出来的](/blog/posts/ai-evolution-15-2020-scaling-laws/) | 缩放律 arXiv:2001.08361（α_N≈0.076 / α_D≈0.095 / α_C≈0.050，C≈6ND）/ GPT-3 175B、300B token、约 3.15×10²³ FLOPs（八档 125M–175B）/ in-context learning / GPT-3 API | ✅ 已发 |
-| 16 | 2022–2026 | 对齐不是终点，是产品化的开始 | ChatGPT / 多模态 / 智能体 | ⬜ 待写 |
+| 16 | 2022–2026 | [2022：对齐只花 1.8% 的算力，1.3B 的模型就赢过了 175B](/blog/posts/ai-evolution-16-2022-alignment-product/) | InstructGPT 的 RLHF 流水线（后训练算力占预训练 1.78%）/ ChatGPT（2022-11-30）/ DPO / GPT-4 多模态 / ReAct·Toolformer·function calling / o1 与 DeepSeek-R1 | ✅ 已发 |
 
 ## 那十六个坎
 
@@ -93,12 +93,12 @@ slug: "ai-evolution"
 2. **卡点**：那一年，什么问题解决不了
 3. **机制**：谁用什么破了它（附可运行 demo）
 4. **产物**：具体到论文 / 机器 / 数据集 / 模型
-5. **局限**：这篇不能证明什么
-6. **下一篇**：它又卡在哪
+5. **下一篇**：它又卡在哪
 
 ---
 
 *本栏目与 `ai-concepts` 概念卡片互为纵横：这一栏讲"怎么走到今天的"，那一栏讲"今天的东西是怎么造的"。*
+
 
 
 
