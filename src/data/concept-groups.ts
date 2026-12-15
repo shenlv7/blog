@@ -28,7 +28,7 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
     name: '架构原理：它为什么能工作',
     desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里 / 稀疏窗口的跨度',
     color: '#8b5cf6',
-    nums: [7, 8, 26, 77, 82, 89, 97, 98],
+    nums: [7, 8, 26, 77, 82, 89, 97, 98, 113],
   },
   {
     key: 'D',
