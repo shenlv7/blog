@@ -21,4 +21,5 @@ export const CONCEPT_LABELS: Record<number, string> = {
   85: 'QAT / STE', 86: '批内负样本', 87: '模型编辑 ROME', 88: '算力最优配比', 89: 'BatchNorm vs LayerNorm',
   90: '元数据过滤', 91: 'Goodput', 92: '分块边界', 93: '裁判位置偏差', 94: 'WSD 调度',
   95: 'HNSW 度数', 96: 'MoE 负载均衡',
+  118: '成员推断 MIA',
 };
