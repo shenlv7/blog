@@ -26,9 +26,9 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'C',
     name: '架构原理：它为什么能工作',
-    desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里 / 稀疏窗口的跨度',
+    desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里 / 稀疏窗口的跨度 / 线性注意力的固定状态与 delta 写入',
     color: '#8b5cf6',
-    nums: [7, 8, 26, 77, 82, 89, 97, 98, 113],
+    nums: [7, 8, 26, 77, 82, 89, 97, 98, 113, 119],
   },
   {
     key: 'D',
