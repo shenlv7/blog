@@ -54,7 +54,7 @@ if (series && seriesOrder) {
       <div class="series-indicator">
         <div class="series-info">
           <span class="series-name">{seriesMeta.name}</span>
-          <span class="series-count">第 {seriesMeta.current} 期 / 共 {seriesMeta.total} 期</span>
+          <span class="series-count">{Number.isInteger(seriesMeta.current) ? `第 ${seriesMeta.current} 期` : '补遗'} / 共 {seriesMeta.total} 期</span>
         </div>
         <div class="series-progress-track">
           <div class="series-progress-fill" style={`width: ${(seriesMeta.current / seriesMeta.total) * 100}%`}></div>
@@ -135,5 +135,6 @@ if (series && seriesOrder) {
     .nav-next { text-align: left; }
   }
 </style>
+
 
 
