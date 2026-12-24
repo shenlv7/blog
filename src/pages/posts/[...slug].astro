@@ -47,7 +47,7 @@ const totalInSeries = series ? allPosts.filter(p => p.data.series === series && 
         <div class="series-badge">
           <a href={`${base}concepts/`}>{seriesName}</a>
           <span>·</span>
-          <span>第 {seriesOrder} 期</span>
+          <span>{Number.isInteger(seriesOrder) ? `第 ${seriesOrder} 期` : '补遗'}</span>
           {totalInSeries > 0 && <span>/ 共 {totalInSeries} 期</span>}
         </div>
       )}
@@ -339,3 +339,4 @@ const totalInSeries = series ? allPosts.filter(p => p.data.series === series && 
     .related-grid { grid-template-columns: 1fr; }
   }
 </style>
+
