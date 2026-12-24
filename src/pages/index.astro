@@ -28,7 +28,7 @@ const conceptPosts = posts
 const publishedCount = conceptPosts.length;
 const conceptGroups = 8;
 const evoPosts = posts
-  .filter(p => p.data.series === 'ai-evolution' && p.data.seriesOrder)
+  .filter(p => p.data.series === 'ai-evolution' && Number.isInteger(p.data.seriesOrder))
   .sort((a, b) => (b.data.seriesOrder || 0) - (a.data.seriesOrder || 0));
 const evoCount = evoPosts.length;
 const evoLatest = evoPosts[0];
@@ -78,7 +78,7 @@ const base = '/blog/';
       <div class="section-label">FEATURED · 精选栏目</div>
       <h2>AI 的进化之路</h2>
       <p class="section-desc">
-        从一个比特，到一个能对话的系统。16 篇编年文章，每篇只讲三件事：那一年卡在哪、谁用什么机制拧开了它、它变成了什么具体的东西。
+        从一个比特，到一个能对话的系统。16 篇编年 + 4 篇补遗，每篇只讲三件事：那一年卡在哪、谁用什么机制拧开了它、它变成了什么具体的东西。
       </p>
     </div>
     <a href={`${base}posts/ai-evolution/`} class="featured-card">
@@ -651,4 +651,5 @@ const base = '/blog/';
     .about-card { padding: 2rem 1.5rem; }
   }
 </style>
+
 
