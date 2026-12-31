@@ -78,7 +78,7 @@ slug: "ai-evolution"
 |---|---|---|---|---|
 | 补遗一 | 1989 | [把 64,660 个连接压成 9,760 个参数，手写邮编识别误差 5.0%](/blog/posts/ai-evolution-b1-1989-lenet-zip/) | Neural Computation 1(4):541–551（1,256 单元 / 64,660 连接 / 9,760 参数；7,291 训练 / 2,007 测试；测试误差 5.0%，全连接对照 8.1%；SUN-4/260 约三天） | ✅ 已发 |
 | 补遗二 | 2013 | [word2vec 没发明词向量，它把每个样本的 2.08 亿次乘加砍成 1,800 次](/blog/posts/ai-evolution-b2-2013-word2vec/) | 论文 arXiv:1301.3781（2013-01-16，ICLR 2013 workshop；CBOW / Skip-gram，6B 词 Google News，300 维 783M 词 53.3%）+ arXiv:1310.4546（2013-10-16，NIPS 2013；负采样 k=5、子采样 t=1e-5，词表 692K，NEG-5 14 分钟 60%）+ 开源 C++ 实现（code.google.com/p/word2vec，每小时数十亿词） | ✅ 已发 |
-| 补遗三 | 2015 | （待写）ResNet：残差连接把网络推到上百层 | arXiv:1512.03385 | ⬜ 待写 |
+| 补遗三 | 2015 | [34 层比 18 层更差不是过拟合：ResNet 用一次加法把深度推到 152 层](/blog/posts/ai-evolution-b3-2015-resnet/) | 论文 arXiv:1512.03385（CVPR 2016 最佳论文）/ ResNet-152 单模型 top-5 4.49%、6 模型集成 3.57% / 11.3 GFLOPs（VGG-16 15.3）/ CIFAR-10 ResNet-110 6.43%、1202 层 7.93% / COCO mAP@[.5,.95] 21.2→27.2 | ✅ 已发 |
 | 补遗四 | 2018 | （待写）预训练 + 微调：ELMo / GPT / BERT | ELMo（NAACL 2018）/ GPT（2018-06）/ BERT（arXiv:1810.04805） | ⬜ 待写 |
 
 ## 那十六个坎
@@ -111,6 +111,7 @@ slug: "ai-evolution"
 ---
 
 *本栏目与 `ai-concepts` 概念卡片互为纵横：这一栏讲"怎么走到今天的"，那一栏讲"今天的东西是怎么造的"。*
+
 
 
 
