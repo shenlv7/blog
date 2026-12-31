@@ -26,7 +26,7 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'C',
     name: '架构原理：它为什么能工作',
-    desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里 / 稀疏窗口的跨度 / 线性注意力的固定状态与 delta 写入 / 一层线性注意力就是一步梯度下降 / 注意力与输出 logit 的三种闸门（qk-norm、softcap、z-loss） / LayerNorm 的均值减法 vs RMSNorm',
+    desc: 'Attention / Transformer / 位置编码 / 归一化统计量取自哪里 / 稀疏窗口的跨度 / 线性注意力的固定状态与 delta 写入 / 一层线性注意力就是一步梯度下降',
     color: '#8b5cf6',
     nums: [7, 8, 26, 77, 82, 89, 97, 98, 113, 119, 124, 125, 126],
   },
@@ -54,9 +54,9 @@ export const CONCEPT_GROUPS: ConceptGroup[] = [
   {
     key: 'G',
     name: '可解释与前沿机制',
-    desc: '注意力汇、提示压缩、推理时计算、SSM、长上下文外推、SAE、CFG 的分布偏移、解释忠实性',
+    desc: '注意力汇、提示压缩、推理时计算、SSM、长上下文外推、SAE、CFG 的分布偏移、流匹配 reflow、解释忠实性',
     color: '#ec4899',
-    nums: [43, 44, 45, 46, 50, 51, 54, 64, 100, 102, 106],
+    nums: [43, 44, 45, 46, 50, 51, 54, 64, 100, 102, 106, 128],
   },
   {
     key: 'H',
@@ -78,8 +78,6 @@ export const CONCEPT_ROUTES = [
   { key: 'engineering', name: '工程派', groups: ['A', 'C', 'D', 'F', 'H'], who: '做推理部署、要压成本' },
   { key: 'research', name: '研究派', groups: ['A', 'C', 'D', 'G', 'E'], who: '读论文、做机制实验' },
 ];
-
-
 
 
 

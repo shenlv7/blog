@@ -22,4 +22,7 @@ export const CONCEPT_LABELS: Record<number, string> = {
   90: '元数据过滤', 91: 'Goodput', 92: '分块边界', 93: '裁判位置偏差', 94: 'WSD 调度',
   95: 'HNSW 度数', 96: 'MoE 负载均衡',
   118: '成员推断 MIA',
+  125: 'logit softcap / z-loss', 126: 'RMSNorm',
+  127: 'RLVR pass@k 边界', 128: '整流流 reflow',
 };
+
